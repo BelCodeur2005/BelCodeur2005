@@ -1,6 +1,6 @@
 # Tchentcheu Jiagam Flanc Bel
 
-Développeur full-stack à Douala (Cameroun), en Master 1 Data Science et Intelligence Artificielle à INUBIL. J'y suis aussi en stage à la cellule informatique jusqu'en mars 2027.
+Développeur full-stack à Douala (Cameroun), en Master 1 Data Science et Intelligence Artificielle à INUBIL.
 
 [LinkedIn](https://www.linkedin.com/in/flanc-tchentcheu)
 
