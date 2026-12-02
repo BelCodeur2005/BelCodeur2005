@@ -18,9 +18,9 @@ Facturation SYSCOHADA pour Bridge Technologies Solutions : numérotation sans tr
 
 `Express` `Prisma` `PostgreSQL` `Next.js`
 
-**[Transtechno Cameroun](https://github.com/BelCodeur2005/transtechno-cmr-website)** · [site](https://transtechno-cmr.com)
+**[Transtechno Cameroun](https://github.com/BelCodeur2005/transtechno-cmr-presentation)** · [site](https://transtechno-cmr.com)
 
-Catalogue, demandes de devis et back-office pour un fournisseur d'équipements médicaux.
+Catalogue, demandes de devis et back-office pour un fournisseur d'équipements médicaux. Code source privé.
 
 `Laravel` `Inertia.js` `React` `Filament`
 
