@@ -6,9 +6,9 @@ Développeur full-stack à Douala (Cameroun), en Master 1 Data Science et Intell
 
 ## Projets
 
-**[INUBIL-VERIFY](https://github.com/BelCodeur2005/inubil-verify)** · [démo](https://inubil-verify.onrender.com)
+**[INUBIL-VERIFY](https://github.com/BelCodeur2005/inubil-verify-presentation)** · [démo](https://inubil-verify.onrender.com)
 
-Au Cameroun, vérifier un diplôme passe souvent par des courriers et des semaines d'attente. Ici, l'empreinte du document est inscrite sur la blockchain et un recruteur le contrôle lui-même. Je m'occupe du backend et de la blockchain, [Belvie Scindie](https://github.com/NGANGUE-conception) du frontend.
+Au Cameroun, vérifier un diplôme passe souvent par des courriers et des semaines d'attente. Ici, l'empreinte du document est inscrite sur la blockchain et un recruteur le contrôle lui-même. Je m'occupe du backend et de la blockchain, [Belvie Scindie](https://github.com/NGANGUE-conception) du frontend. Code source privé, présenté sur demande.
 
 `NestJS` `PostgreSQL` `Solidity` `Polygon`
 
