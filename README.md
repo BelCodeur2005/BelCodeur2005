@@ -1,8 +1,6 @@
 # Tchentcheu Jiagam Flanc Bel
 
-Développeur full-stack à Douala (Cameroun), en Master 1 Data Science et Intelligence Artificielle à INUBIL. Major de promotion en BTS Génie Logiciel, puis major des formations délocalisées à INUBIL en licence professionnelle (Université d'Évry Paris-Saclay).
-
-[LinkedIn](https://www.linkedin.com/in/flanc-tchentcheu)
+Développeur full-stack à Douala (Cameroun), en Master 1 Data Science et Intelligence Artificielle à INUBIL. Major de promotion en BTS Génie Logiciel, puis major des formations délocalisées à INUBIL en licence (Université d'Évry Paris-Saclay).
 
 ## Projets
 
